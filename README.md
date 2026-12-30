@@ -1,10 +1,14 @@
-## Hi, I'm Aniruth Reddy
+<div align="center">
 
-Product Design Intern (UI/UX) at BookMyWarehouse · B.Tech CSE, Vel Tech (2024–2028) · Hyderabad, India
+<img src="assets/hero.svg" alt="Aniruth Reddy — JavaScript / TypeScript / Python" width="100%" />
+
+**Product Design Intern (UI/UX) at BookMyWarehouse · B.Tech CSE, Vel Tech (2024–2028) · Hyderabad, India**
 
 I build and design products end to end — from the interface to the code behind it.
 
-[Portfolio](https://www.aniruthreddy.dev/) · [LinkedIn](https://www.linkedin.com/in/aniruthreddy) · aniruthreddy1@gmail.com
+[Portfolio](https://www.aniruthreddy.dev/) · [LinkedIn](https://www.linkedin.com/in/aniruthreddy) · [aniruthreddy1@gmail.com](mailto:aniruthreddy1@gmail.com)
+
+</div>
 
 ## Projects
 
@@ -17,7 +21,7 @@ I build and design products end to end — from the interface to the code behind
 
 ## What I work with
 
-TypeScript · JavaScript · Python · Java · C++ · React · React Native / Expo · Node.js · Express · FastAPI · Tailwind CSS · MongoDB · MySQL · REST APIs · Git / GitHub Actions
+`TypeScript` `JavaScript` `Python` `Java` `C++` `React` `React Native / Expo` `Node.js` `Express` `FastAPI` `Tailwind CSS` `MongoDB` `MySQL` `REST APIs` `Git / GitHub Actions`
 
 ## Currently
 
