@@ -1,37 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Contact: GitHub @aniruthramidi, aniruthreddy.dev, LinkedIn aniruthreddy">
   <defs>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="rgba(0,229,255,0.055)" stroke-width="1"/>
+      <path d="M28 0H0V28" fill="none" stroke="rgba(255,59,92,0.055)" stroke-width="1"/>
     </pattern>
     <radialGradient id="glow" cx="85%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="rgba(0,229,255,0.14)"/>
-      <stop offset="100%" stop-color="rgba(0,229,255,0)"/>
+      <stop offset="0%" stop-color="rgba(255,59,92,0.14)"/>
+      <stop offset="100%" stop-color="rgba(255,59,92,0)"/>
     </radialGradient>
     
   <style>
-    .label { font-family: Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 3px; fill: #8B98A5; }
-    .title { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 30px; font-weight: 700; fill: #E6EDF3; }
-    .big { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 44px; font-weight: 800; fill: #E6EDF3; }
-    .sub { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17px; fill: #E6EDF3; }
-    .mono { font-family: Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #E6EDF3; }
-    .cyan { fill: #00E5FF; }
+    .label { font-family: Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 3px; fill: #A6A6A6; }
+    .title { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 30px; font-weight: 700; fill: #FFFFFF; }
+    .big { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 44px; font-weight: 800; fill: #FFFFFF; }
+    .sub { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17px; fill: #FFFFFF; }
+    .mono { font-family: Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #FFFFFF; }
+    .accent { fill: #FF3B5C; }
   </style>
   </defs>
-  <rect width="1200" height="340" fill="#050810"/>
+  <rect width="1200" height="340" fill="#000000"/>
   <rect width="1200" height="340" fill="url(#grid)"/>
   <rect width="1200" height="340" fill="url(#glow)"/>
-  <rect x="0" y="0" width="1200" height="3" fill="#00E5FF" opacity="0.8"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#FF3B5C" opacity="0.8"/>
   <text x="64" y="64" class="label">MAKE SOMETHING WORTH NOTICING</text>
   <text x="64" y="112" class="title">Let&#8217;s build the next one together.</text>
   <text x="64" y="152" class="sub" opacity="0.75">Product design, full-stack builds and AI features &#8212; open to internships and collaborations.</text>
-  <circle cx="67" cy="206" r="3" fill="#00E5FF"/><text x="84" y="211" class="label">GITHUB</text>
+  <circle cx="67" cy="206" r="3" fill="#FF3B5C"/><text x="84" y="211" class="label">GITHUB</text>
   <text x="220" y="212" class="mono">@aniruthramidi</text>
-  <circle cx="67" cy="248" r="3" fill="#00E5FF"/><text x="84" y="253" class="label">PORTFOLIO</text>
+  <circle cx="67" cy="248" r="3" fill="#FF3B5C"/><text x="84" y="253" class="label">PORTFOLIO</text>
   <text x="220" y="254" class="mono">www.aniruthreddy.dev</text>
-  <circle cx="67" cy="290" r="3" fill="#00E5FF"/><text x="84" y="295" class="label">LINKEDIN</text>
+  <circle cx="67" cy="290" r="3" fill="#FF3B5C"/><text x="84" y="295" class="label">LINKEDIN</text>
   <text x="220" y="296" class="mono">linkedin.com/in/aniruthreddy</text>
-  <circle cx="667" cy="206" r="3" fill="#00E5FF"/><text x="684" y="211" class="label">EMAIL</text>
+  <circle cx="667" cy="206" r="3" fill="#FF3B5C"/><text x="684" y="211" class="label">EMAIL</text>
   <text x="790" y="212" class="mono">aniruthreddy1@gmail.com</text>
-  <circle cx="667" cy="248" r="3" fill="#00E5FF"/><text x="684" y="253" class="label">BASED IN</text>
+  <circle cx="667" cy="248" r="3" fill="#FF3B5C"/><text x="684" y="253" class="label">BASED IN</text>
   <text x="790" y="254" class="mono">Hyderabad, India</text>
 </svg>

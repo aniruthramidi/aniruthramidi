@@ -34,7 +34,7 @@ Product Design Intern (UI/UX) at **BookMyWarehouse** and B.Tech CSE student at *
 
 ## Momentum, made visible
 
-<img src="assets/momentum.svg" alt="801 contributions, 70 active days, 2-day streak, 23 repositories, 3 stars, 2 followers" width="100%" />
+<img src="assets/momentum.svg" alt="802 contributions, 70 active days, 2-day streak, 23 repositories, 3 stars, 2 followers" width="100%" />
 
 ## The trail behind the work
 
