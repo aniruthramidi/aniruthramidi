@@ -13,6 +13,7 @@ Product Design Intern (UI/UX) at **BookMyWarehouse** and B.Tech CSE student at *
 ## What moves the work
 
 - **[Dacovo](https://github.com/aniruthramidi/DacOVO)** — every parcel, tracked. Parcel tracking across Indian couriers with Gmail auto-import, a scam detector and an OTP vault. [Try the PWA](https://trackly-pwa.vercel.app)
+- **[SheetDost](https://github.com/aniruthramidi/syncflow)** — your Google Sheet leads, in Zoho CRM automatically, without duplicates. Idempotent sync that only sends new or changed rows.
 - **[Retrieva](https://github.com/aniruthramidi/Retrieva)** — ask your documents anything, and get answers where every claim is cited back to its source.
 - **[Portfolio](https://github.com/aniruthramidi/portfolio)** — the design side of the signal: case studies, motion and UI work at [aniruthreddy.dev](https://www.aniruthreddy.dev/).
 
@@ -20,13 +21,14 @@ Product Design Intern (UI/UX) at **BookMyWarehouse** and B.Tech CSE student at *
 
 <img src="assets/tools.svg" alt="Language share: JavaScript 35%, TypeScript 25%, Python 24%, Swift 5%, CSS 5%" width="100%" />
 
-`React` `React Native / Expo` `Node.js` `Express` `FastAPI` `Tailwind CSS` `Framer Motion` `MongoDB` `MySQL` `REST APIs` `Git / GitHub Actions`
+`Next.js` `React` `React Native / Expo` `Node.js` `PostgreSQL` `Prisma` `Redis / BullMQ` `Express` `FastAPI` `Tailwind CSS` `Framer Motion` `MongoDB` `MySQL` `REST APIs` `Git / GitHub Actions`
 
 ## Built, shipped, shared
 
 - **[Dacovo](https://github.com/aniruthramidi/DacOVO)** — Parcel tracking across Indian couriers (Delhivery, Blue Dart, DTDC, Ekart, India Post and more) with Gmail auto-import, barcode scanning, a scam detector and an OTP vault. React Native / Expo, TypeScript. [Try the PWA](https://trackly-pwa.vercel.app)
+- **[SheetDost](https://github.com/aniruthramidi/syncflow)** — Multi-tenant SaaS that syncs contacts/leads from Google Sheets to Zoho CRM: column mapping, unique-key idempotency (re-runs never duplicate), only-changed rows, dry-run preview, schedules, run history with row-level results, retry-failed, and email alerts. Encrypted OAuth tokens, workspace isolation. Next.js, TypeScript, PostgreSQL / Prisma, Redis / BullMQ. 64 tests.
 - **[Retrieva](https://github.com/aniruthramidi/Retrieva)** — RAG app: upload documents, hybrid dense + sparse search with Reciprocal Rank Fusion, and LLM answers where every claim is cited. Python / FastAPI, React, TypeScript.
-- **[Multimodal RAG](https://github.com/aniruthramidi/multimodal-rag)** — RAG over text, images and tables in PDFs, with per-modality FAISS indexes, a query router, and modality citations. GPT-4V / OpenAI with an offline fallback. 44 tests. [RAG case study (Retrieva + Multimodal RAG)](https://www.aniruthreddy.dev/rag-case-study.pdf)
+- **[Multimodal RAG](https://github.com/aniruthramidi/multimodal-rag)** — RAG over text, images and tables in PDFs, with per-modality FAISS indexes, a query router, and modality citations. GPT-4V / OpenAI with an offline fallback. 71 tests. [RAG case study (Retrieva + Multimodal RAG)](https://www.aniruthreddy.dev/rag-case-study.pdf)
 - **[Decibel](https://github.com/aniruthramidi/decibel)** — Real-time decibel meter and frequency visualizer in the browser, built with React, Vite and the Web Audio API.
 - **[Portfolio](https://github.com/aniruthramidi/portfolio)** — My portfolio site with project case studies. React, Vite, Tailwind CSS, Framer Motion. [aniruthreddy.dev](https://www.aniruthreddy.dev/)
 - **[Tunely](https://github.com/aniruthramidi/tunely)** — Music streaming project built with React and the Web Audio API.
